@@ -50,3 +50,10 @@ Visibility: public
   in the private work record.
 - Do not switch accounts or providers, or change sharing, credentials, or
   settings to make a link work. Independent repository work can continue.
+
+## Project records
+
+- [VISION.md](VISION.md): purpose, intended users and outcomes.
+- [PROGRESS.md](PROGRESS.md): current evidence, decision gates and next steps.
+- [ANATOMY.md](ANATOMY.md): implemented architecture, tech stack and working commands.
+- Supporting: [DESIGN.md](DESIGN.md), [README.md](README.md), and [CHANGELOG.md](CHANGELOG.md).
