@@ -9,6 +9,41 @@ subtree, not a separate Git repository. npm is a distribution.
 - **State and integration:** host files, directories, metadata and plugin conventions are the boundaries; no hosted service or shared database. Inventory and adapters normalize client capabilities; verify final state by reading the client's own stores.
 - **Verification:** Bun test/lint/typecheck/build scripts under `app/`; the package README documents compatibility and launch commands.
 
+### Runtime and delivery evidence
+
+The interactive hub uses React and Ink from the Bun build tooling; the shipped CLI is a Node.js package. `app/.deepsec` is an isolated review tool, not a runtime dependency of the CLI. Host integrations use the client’s state files; no hosted state service is required. [PROGRESS.md](PROGRESS.md) records release 0.21.0 and keeps native Cursor activation unverified.
+
+### Direct dependencies
+
+Declared specs come from the named manifests. Locked entries are checkout resolutions, not reports of installed or deployed versions. A range, optional package, or local fixture is not a production claim.
+
+**[`app/.deepsec/package.json`](app/.deepsec/package.json)**
+
+Lock evidence: [`app/.deepsec/bun.lock`](app/.deepsec/bun.lock).
+
+| Package | Declared | Locked | Scope | Role |
+| --- | --- | --- | --- | --- |
+| `deepsec` | `^1.1.13` | `1.1.13` | Runtime | Repository security review tooling |
+
+**[`app/package.json`](app/package.json)**
+
+Runtime constraints: `node >=22`, `bun >=1.0.0`.
+Lock evidence: [`app/bun.lock`](app/bun.lock).
+
+| Package | Declared | Locked | Scope | Role |
+| --- | --- | --- | --- | --- |
+| `@oxlint/plugins` | `1.81.0` | `1.81.0` | Development | Lint plugin API |
+| `@types/bun` | `latest` | `1.3.13` | Development | TypeScript declaration support |
+| `@types/js-yaml` | `^4.0.9` | `4.0.9` | Development | TypeScript declaration support |
+| `@types/react` | `^19.2.14` | `19.2.14` | Development | TypeScript declaration support |
+| `ink` | `^7.0.2` | `7.0.2` | Development | Terminal UI |
+| `js-yaml` | `^4.1.0` | `4.1.1` | Development | YAML parsing |
+| `json5` | `^2.2.3` | `2.2.3` | Development | JSON5 parsing |
+| `oxlint` | `1.81.0` | `1.81.0` | Development | Linting |
+| `react` | `^19.2.6` | `19.2.6` | Development | React view layer |
+| `smol-toml` | `^1.3.1` | `1.6.1` | Development | TOML parsing |
+| `typescript` | `^5` | `5.9.3` | Host / peer | Type checking and compilation |
+
 ## At a glance
 
 ```text
