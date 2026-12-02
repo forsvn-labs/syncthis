@@ -3,9 +3,9 @@
 Cross-client sync, adaptation, and verification for installed Agent Plugins.
 
 - [VISION.md](VISION.md): users, intended outcomes, and scope.
-- [BRAIN.md](BRAIN.md): external knowledge key and authorized Drive access.
-- [ANATOMY.md](ANATOMY.md): architecture and repository map.
-- [PROGRESS.md](PROGRESS.md): dated state, blockers, and next steps.
+- [USAGE.md](USAGE.md): commands and what each one does.
+- [PROGRESS.md](PROGRESS.md): shipping, next, and shipped work.
+- [ANATOMY.md](ANATOMY.md): architecture, repository map, and external sources.
 
 ## Run from source
 

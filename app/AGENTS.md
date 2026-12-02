@@ -1,6 +1,6 @@
 # Project context
 
-Core Horsemen records: [BRAIN.md](../BRAIN.md), [VISION.md](../VISION.md), [PROGRESS.md](../PROGRESS.md), [ANATOMY.md](../ANATOMY.md).
+Core Horsemen records: [VISION.md](../VISION.md), [USAGE.md](../USAGE.md), [PROGRESS.md](../PROGRESS.md), [ANATOMY.md](../ANATOMY.md).
 
 Supporting project docs: [DESIGN.md](../DESIGN.md), [README.md](../README.md), [CHANGELOG.md](../CHANGELOG.md).
 
