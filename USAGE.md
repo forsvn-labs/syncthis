@@ -59,6 +59,6 @@ paths, and the sync preview. It exits non-zero when anything is blocked.
 - Native and readable: Claude Code, Codex, GitHub Copilot, Grok Build.
 - Adapted only: Cursor, OpenCode, Hermes Agent, Gemini CLI, Kimi CLI, Antigravity, Windsurf, OpenClaw, Goose, Pi, Cline, Prime Agent.
 - Cursor is write-only. A push there is `adapted`, never verified native.
-- Syncthis does not browse or install plugins from the internet.
+- The documented commands do not browse or install plugins from the internet. Hidden compatibility paths `plugins add` and `plugins mirror` remain.
 
 Full command reference and host matrix: [app/README.md](app/README.md).

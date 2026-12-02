@@ -7,8 +7,9 @@ Public source: [forsvn-labs/syncthis](https://github.com/forsvn-labs/syncthis).
 
 ## Stack
 
-- Language: TypeScript. Bun for development and build; Node 22+ for the installed CLI, because Ink 7 needs it.
-- UI: React and Ink for the interactive hub.
+- Language: TypeScript 5. Bun 1 for development, tests, and build; Node 22+ for the installed CLI, because Ink 7 needs it.
+- UI: React 19 and Ink 7 for the interactive hub, bundled at build time.
+- Lint: oxlint 1, with custom rules in `app/tools/oxlint/`.
 - State: each agent's own files and CLIs. Syncthis keeps a managed package store and `.syncthis-managed.json` markers.
 - `app/.deepsec/`: a separate review tool, not a CLI dependency.
 
@@ -28,10 +29,25 @@ Public source: [forsvn-labs/syncthis](https://github.com/forsvn-labs/syncthis).
 
 ## How it connects
 
-1. Inventory reads installed plugins from readable native hosts.
-2. Each plugin is copied into the content-addressed package store.
-3. Reconcile plans one outcome per plugin-target; apply runs each target's own installer or adaptation.
-4. Activation reads every readable target again. An installer exit code is never proof.
+```mermaid
+flowchart LR
+  CLI["CLI<br>app/bin/syncthis.ts"] --> Services
+  Hub["Ink hub<br>app/src/control-center.tsx"] --> Services
+  subgraph Services["Shared services"]
+    Inv["Inventory<br>plugins/inventory.ts"] --> Store["Package store"]
+    Store --> Rec["Reconcile<br>plugins/reconcile.ts"]
+    Rec --> Apply["Native install or adaptation<br>plugins/host-sync.ts"]
+    Apply --> Act["Activation and verify<br>plugins/activation.ts"]
+  end
+  Hosts[("Agent plugin state<br>Claude Code, Codex, Copilot, Grok Build")] --> Inv
+  Apply --> Hosts
+  Act -->|fresh read| Hosts
+  Adapted[("Adapted targets<br>Cursor, OpenCode, and others")]
+  Apply --> Adapted
+  Doctor["Doctor<br>app/src/doctor.ts"] --> Inv
+```
+
+Each plugin-target gets one outcome from `plugins/outcome.ts`. An installer exit code is never proof; only the fresh read counts.
 
 ## Run
 
@@ -42,12 +58,13 @@ Public source: [forsvn-labs/syncthis](https://github.com/forsvn-labs/syncthis).
 
 ## Sources
 
-- Google Drive project `forsvn/syncthis`: client-contract research, compatibility research, and verification captures. Open `OPEN THIS.md` first. Access: Hung's personal account; resolve with `python3 drive_projects.py forsvn/syncthis` in the private tools repository.
+- Google Drive project `forsvn/syncthis`: client-contract research, compatibility research, and verification captures. Open `OPEN THIS.md` first. Access: the owner's authorized personal account; resolve with `python3 drive_projects.py forsvn/syncthis` in the private tools repository.
 - npm package: [@forsvn/syncthis](https://www.npmjs.com/package/@forsvn/syncthis).
 
 ## Gotchas
 
 - This repository is public. Keep folder IDs, mounted paths, and credentials out of it.
+- If Drive access fails, ask the owner for the folder. Do not change accounts, sharing, or credentials to make a link work.
 - Directory presence is inventory, not native activation.
 - Cursor lists `~/.cursor/plugins/local` but has no native read-back. Keep it `adapted`.
 - Grok Build removal is repository-wide; Syncthis refuses ambiguous removals to protect unrelated plugins.
