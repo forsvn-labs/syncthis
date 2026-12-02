@@ -1,51 +1,26 @@
 # Progress
 
-Updated: 2026-10-23 · Stage: live · Health: At risk
+Next action: Run the package gates (`bun run test`, `lint`, `typecheck`,
+`build` in `app/`) before a new release. Owner: unknown.
 
-The recorded release is 0.21.0. Host-directory work is integrated source,
-with no later package release established. Product checks were not rerun.
-The historical archive gate has no recorded outcome.
+## Shipping
 
-Next action: Run the existing package gates before a new release. Owner: Unknown.
+- Host-directory map, doctor host inventory, host-skills adaptation, and managed removal: merged, not released. See `[Unreleased]` in [app/CHANGELOG.md](app/CHANGELOG.md).
+- Verified native Cursor lifecycle: blocked by the lack of a readable, testable activation contract.
 
-## Current state
+## Next
 
-| State | Item | Evidence | Date |
-| --- | --- | --- | --- |
-| Built, not shipped | Host-directory mapping and Cursor manifest guard | `d046ff2`, `5d556c5`, [host-sync tests](app/tests/plugin-host-sync.test.ts); reviewed 2026-10-23 | 2026-09-17 |
-| Built, not shipped | Doctor presentation, host-skills adaptation, managed removal, and test pruning | [Package changelog](app/CHANGELOG.md), Unreleased; no separate active implementation branch established | 2026-10-23 |
-| Next | Maintain 0.21.0 hub, activation safety, compatibility, and release contracts | Previous STATUS, source baseline `00a5a43`; keep source, bundle, docs, and npm aligned | 2026-10-23 |
-| Blocked | Verified native Cursor lifecycle | [Product contract](app/docs/plugin-product-contract.md#cursor-limitation); no readable, testable activation contract | 2026-10-23 |
-| Needs decision | Historical validation gate: archive absent traction by 2026-08-01, or earlier if executor.sh adds Claude-plugin support | Hung; [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md); gate outcome unknown | 2026-06-20 |
+- Release the unreleased work, then check that the npm version matches the tag.
+- Hung decides the June validation gate: archive Syncthis if traction is absent by 2026-08-01, or earlier if executor.sh adds Claude-plugin support. The outcome is not recorded. See the [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md).
 
-## Gates
+## Backlog
 
-- Before a new package, run existing test, lint, typecheck, and build gates from [README](README.md#run-from-source).
-- After an authorized publish, verify release/version parity. Tests or a merge do not prove delivery.
-- Plan before writes. Verify native activation with a fresh authoritative read; directory inventory alone proves no activation.
-- Expand native lifecycle support only with readable, testable evidence. Cursor remains write-only/adapted under the [product contract](app/docs/plugin-product-contract.md).
+- Gather real package-use feedback. Prioritize proven client-contract gaps. Add clients only with capability-preservation evidence.
 
-## Later
+## Shipped
 
-- Gather real package-use feedback. Prioritize demonstrated client-contract gaps; additional clients need capability-preservation evidence.
-
-## 2026-11-01
-
-- Migrated records to PROGRESS. Old STATUS and ROADMAP are in commit `d8cedb7`.
-  Product state and provider access were not reverified.
-- Flagged the historical validation gate. Later releases and the accepted
-  October vision exist, but the gate's disposition is not recorded.
-
-## 2026-10-23
-
-- Reviewed source baseline `00a5a43` in [PR #13](https://github.com/forsvn-labs/syncthis/pull/13).
-  Host-directory commits were integrated. Package tests, live client
-  contracts, and npm availability were not rechecked.
-
-## 2026-08-26
-
-- Recorded release 0.21.0: installed-plugin hub, guarded activation and
-  configuration, compatibility, and release-truth work. Evidence:
-  [published release](https://github.com/forsvn-labs/syncthis/releases/tag/v0.21.0),
-  [package changelog](app/CHANGELOG.md), local tag `v0.21.0`, and
-  [package version](app/package.json). No fresh runtime or npm check is implied.
+- 2026-08-26: The no-argument command opens the plugin hub, with an interactive enable and disable flow. Node 22+ is required. [v0.21.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.21.0)
+- 2026-08-25: The product name is Syncthis again; interactive writes use explicit confirmation. [0.20.0](app/CHANGELOG.md)
+- 2026-08-11: Pi and Cline removal reaches the selected agents; removal success needs fresh verification. [v0.19.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.19.0)
+- 2026-08-10: Grok Build syncs natively; Prime Agent gets adapted skills. [v0.18.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.18.0)
+- 2026-08-10: Sync discovers installed plugins in every readable client and reports one outcome per target. [v0.17.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.17.0)
