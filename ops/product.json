@@ -16,7 +16,7 @@
   "surfaces": [
     { "type": "cli", "dir": "../app/", "sourceRepo": "hungv47/ipse", "repo": "forsvn-labs/syncthis", "url": "https://www.npmjs.com/package/@forsvn/syncthis", "marketing": false }
   ],
-  "brand": { "path": "brand/", "status": "stub", "inherits": "forsvn-house" },
+  "brand": { "path": "DESIGN.md", "status": "stub", "inherits": "forsvn-house" },
   "parent": "forsvn-house",
   "notes": "Agent Plugins is canonical; Syncthis is the portability layer. The standalone landing page is offline, so the public mirror README and npm page are the active public surfaces."
 }

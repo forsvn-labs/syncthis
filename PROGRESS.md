@@ -19,6 +19,7 @@ Next action: Run the package gates (`bun run test`, `lint`, `typecheck`,
 
 ## Shipped
 
+- 2026-12-04: Design home: DESIGN.md holds the terminal colours and TASTE.md the judgment. The brand stub is gone. No Doop canvas: no designs yet.
 - 2026-08-26: The no-argument command opens the plugin hub, with an interactive enable and disable flow. Node 22+ is required. [v0.21.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.21.0)
 - 2026-08-25: The product name is Syncthis again; interactive writes use explicit confirmation. [0.20.0](app/CHANGELOG.md)
 - 2026-08-11: Pi and Cline removal reaches the selected agents; removal success needs fresh verification. [v0.19.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.19.0)
