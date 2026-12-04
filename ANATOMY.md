@@ -58,7 +58,7 @@ Each plugin-target gets one outcome from `plugins/outcome.ts`. An installer exit
 
 ## Sources
 
-- Google Drive project `forsvn/syncthis`: client-contract research, compatibility research, and verification captures. Open `OPEN THIS.md` first. Access: the owner's authorized personal account; resolve with `python3 drive_projects.py forsvn/syncthis` in the private tools repository.
+- Google Drive project `forsvn/syncthis`: empty since the 2026-12-02 cleanup; the key stays for new originals. Access: the owner's authorized personal account; resolve with `python3 drive_projects.py forsvn/syncthis` in the private tools repository.
 - npm package: [@forsvn/syncthis](https://www.npmjs.com/package/@forsvn/syncthis).
 
 ## Gotchas
