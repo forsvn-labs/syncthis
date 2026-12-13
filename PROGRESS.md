@@ -1,27 +1,78 @@
 # Progress
 
-Next action: Run the package gates (`bun run test`, `lint`, `typecheck`,
-`build` in `app/`) before a new release. Owner: unknown.
+## 2026-12-13
 
-## Shipping
+**Shipped:** Nothing shipped to npm today. The latest release is 0.21.0.
 
-- Host-directory map, doctor host inventory, host-skills adaptation, and managed removal: merged, not released. See `[Unreleased]` in [app/CHANGELOG.md](app/CHANGELOG.md).
-- Verified native Cursor lifecycle: blocked by the lack of a readable, testable activation contract.
+**For people:** You can inspect installed plugins in the hub. The new directory map, Doctor table, skill paths and removal of managed copies are in source only.
 
-## Next
+**Next:** The owner needs to record the [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md) decision. If work continues, the release maintainer should resolve the existing lint errors, run the [package checks](ANATOMY.md#run) and compare the next npm version with its tag.
 
-- Release the unreleased work, then check that the npm version matches the tag.
-- Hung decides the June validation gate: archive Syncthis if traction is absent by 2026-08-01, or earlier if executor.sh adds Claude-plugin support. The outcome is not recorded. See the [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md).
+**Blocked:** The June plan called for archiving the project without traction by August 1, or earlier if executor.sh added Claude plugin support. The decision is not recorded. The package fails `bun run lint`. To verify Cursor activation, maintainers still need a repeatable way to read its active plugins.
 
-## Backlog
+**Proof:** [Published package](https://www.npmjs.com/package/@forsvn/syncthis/v/0.21.0) · [Unreleased changes](app/CHANGELOG.md#unreleased) · [Cursor limits](app/README.md#compatibility-honesty)
 
-- Gather real package-use feedback. Prioritize proven client-contract gaps. Add clients only with capability-preservation evidence.
+### Backlog
 
-## Shipped
+Collect [reports from package users](https://github.com/forsvn-labs/syncthis/issues).
+Fix confirmed gaps in how agents handle plugins. Add an agent only when tests show which capabilities it preserves.
 
-- 2026-12-04: Design home: DESIGN.md holds the terminal colours and TASTE.md the judgment. The brand stub is gone. No Doop canvas: no designs yet.
-- 2026-08-26: The no-argument command opens the plugin hub, with an interactive enable and disable flow. Node 22+ is required. [v0.21.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.21.0)
-- 2026-08-25: The product name is Syncthis again; interactive writes use explicit confirmation. [0.20.0](app/CHANGELOG.md)
-- 2026-08-11: Pi and Cline removal reaches the selected agents; removal success needs fresh verification. [v0.19.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.19.0)
-- 2026-08-10: Grok Build syncs natively; Prime Agent gets adapted skills. [v0.18.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.18.0)
-- 2026-08-10: Sync discovers installed plugins in every readable client and reports one outcome per target. [v0.17.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.17.0)
+## 2026-12-04
+
+**Shipped:** Internal only. Contributors can find the terminal colors and the reasons for them in the design records.
+
+**For people:** The unused brand template is gone. There is no separate design canvas.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [Design records](https://github.com/forsvn-labs/syncthis/commit/9badca7) · [Design rules](DESIGN.md#colors)
+
+## 2026-08-26
+
+**Shipped:** Run `syncthis` to open the plugin hub. You can now turn plugins on or off by agent.
+
+**For people:** Use Node.js 22 or later. Review the exact commands before you confirm.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [v0.21.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.21.0) · [Try it](FEATURES.md#open-the-plugin-hub) · [Try it](FEATURES.md#enable-or-disable-a-plugin)
+
+## 2026-08-25
+
+**Shipped:** The product name is Syncthis again. The interactive controls now ask for confirmation before a write.
+
+**For people:** You can review the plan and cancel without changing your setup.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [0.20.0 notes](app/CHANGELOG.md#0200--2026-08-25) · [npm release](https://www.npmjs.com/package/@forsvn/syncthis/v/0.20.0) · [Try it](FEATURES.md#open-the-plugin-hub)
+
+## 2026-08-11
+
+**Shipped:** Removal now reaches the selected Pi and Cline installations.
+
+**For people:** Syncthis checks each agent again before it reports success. You can see if any content remains.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [v0.19.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.19.0) · [Try it](FEATURES.md#remove-a-plugin)
+
+## 2026-08-10
+
+**Shipped:** Sync finds plugins in every readable agent and reports one outcome per target. Grok Build can use native plugins. Prime Agent receives compatible skills.
+
+**For people:** You can see which parts of a plugin work when you switch agents.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [v0.18.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.18.0) · [Try it](FEATURES.md#sync-installed-plugins) · [v0.17.0](https://github.com/forsvn-labs/syncthis/releases/tag/v0.17.0) · [Try it](FEATURES.md#list-installed-plugins)
