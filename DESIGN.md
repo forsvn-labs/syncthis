@@ -71,6 +71,10 @@ tokens, corner radii or font licenses.
 
 - **Preference:** Keep a quiet FORSVN terminal. The [September palette change](https://github.com/forsvn-labs/syncthis/commit/7355f81) replaces neon cyan and green with the house paper colors.
 - **Voice:** Use the [Syncthis name](app/CHANGELOG.md#0200--2026-08-25) and the literal promise “Install a plugin once. Use it everywhere.”
-- **Open question:** Keep the house colors and terminal font or develop a separate logo, palette and typeface? The [design record](https://github.com/forsvn-labs/syncthis/commit/9badca7) lists no separate canvas.
-- **Open question:** Restore the [retired landing page](ops/README.md#wiring) or keep the README and npm page as the entry points?
-- **Open question:** What was the [June validation decision](PROGRESS.md#2026-12-13)?
+
+### Owner decisions · 2026-12-13
+
+- Preserve supported capabilities. Show losses in the preview so people can decide [before sync](VISION.md#our-mission).
+- Keep the FORSVN colors and the terminal font. The [design record](https://github.com/forsvn-labs/syncthis/commit/9badca7) lists no separate canvas.
+- Keep the [README](README.md) and [npm page](https://www.npmjs.com/package/@forsvn/syncthis) as public entry points. The [landing page](ops/README.md#wiring) stays retired.
+- Confirm [evidence of use](PROGRESS.md#2026-12-13) before another release.

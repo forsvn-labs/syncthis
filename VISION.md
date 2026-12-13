@@ -14,6 +14,8 @@ Before you apply a change, you can see what differs and what you would lose.
 
 ## Our mission
 
+Preserve supported capabilities and disclose losses before sync.
+
 We find installed plugins, adapt them, configure them and check the result.
 We report the same outcome in the CLI and the interactive hub.
 
