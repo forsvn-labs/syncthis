@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "id": "syncthis",
+  "name": "Syncthis",
+  "workspace": {
+    "id": "forsvn",
+    "name": "FORSVN",
+    "owner": "forsvn-labs"
+  },
+  "color": "#5236e4"
+}
