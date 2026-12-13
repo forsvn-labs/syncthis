@@ -2,29 +2,29 @@
 
 Install a plugin once. Use it everywhere.
 
-## Problem
+## Who we serve
 
-People need to carry one canonical plugin installation across clients. The
-outcome that matters most: each plugin's capabilities are preserved where
-supported, with drift and capability loss visible before changes are applied.
+We serve people who use several coding agents. They need to carry one
+plugin installation across clients.
 
-Done means Syncthis owns discovery, adaptation, configuration, reconciliation,
-verification, and reporting, with consistent CLI and interactive hub outcomes.
+## The future we want
 
-## Who it is for
+When you switch agents, you keep each capability the new agent supports.
+Before you apply a change, you can see what differs and what you would lose.
 
-- People using several coding agents.
+## Our mission
 
-## Principles
+We find installed plugins, adapt them, configure them and check the result.
+We report the same outcome in the CLI and the interactive hub.
 
-- Discover installed plugins from readable native hosts.
-- Plan before writes. Apply explicit, reversible changes through the appropriate target contract.
-- Verify native activation with a fresh authoritative read. Directory inventory alone never proves activation.
-- Cursor remains write-only until a readable, testable lifecycle contract exists.
+## What we choose
 
-## Never
+We choose verified activation over a claim that a copied directory works.
+We read the agent's own records again after each native change.
+Cursor stays write-only until we can read and test activation.
 
-- Agent Plugins owns the model. Syncthis does not create another manifest, plugin standard, hosted registry, or marketplace.
-- It does not silently convert away capabilities or claim native parity from a copied directory.
+We plan explicit, reversible changes before we write. We never hide lost
+capabilities. Agent Plugins owns the model. We do not create another
+manifest, plugin standard, hosted registry or marketplace.
 
 Exact outcomes: [product contract](app/docs/plugin-product-contract.md).

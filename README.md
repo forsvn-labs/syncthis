@@ -1,17 +1,34 @@
 # Syncthis
 
-Cross-client sync, adaptation, and verification for installed Agent Plugins.
+**Install a plugin once. Use it everywhere.**
 
-- [VISION.md](VISION.md): users, intended outcomes, and scope.
-- [USAGE.md](USAGE.md): commands and what each one does.
-- [PROGRESS.md](PROGRESS.md): shipping, next, and shipped work.
-- [ANATOMY.md](ANATOMY.md): architecture, repository map, and external sources.
+If you use several coding agents, Syncthis shows which ones can use your
+installed plugins. Preview the changes and see which capabilities you would
+lose before you sync.
 
-## Run from source
+## Quick start
 
-Use Bun for development and Node 22+ for the installed CLI.
+1. Install Node.js 22 or later. Run `npm install -g @forsvn/syncthis`.
+2. Run `syncthis plugins list`. Find a plugin you installed in Claude Code,
+   Codex, GitHub Copilot or Grok Build.
+3. Run `syncthis sync --dry-run`. Check the [outcome for each agent](FEATURES.md#sync-installed-plugins).
+   The preview makes no changes.
 
-```bash
+Run `syncthis` in a terminal to open the interactive hub.
+
+## Explore
+
+- [Use a feature](FEATURES.md) · [Commands and supported agents](app/README.md) · [Release notes](CHANGELOG.md)
+- [Our mission](VISION.md) · [What happened today](PROGRESS.md)
+- [How it works](ANATOMY.md) · [Design rules](DESIGN.md) · [Original files](BINARY.md)
+
+## Contributing
+
+[Report a problem](https://github.com/forsvn-labs/syncthis/issues) with the
+agent, Syncthis version and steps to repeat it. Remove private paths and values.
+For a pull request, use Bun 1 or later to run the checks from the repository root:
+
+```sh
 cd app
 bun install
 bun bin/syncthis.ts help
@@ -21,8 +38,6 @@ bun run typecheck
 bun run build
 ```
 
-Published usage: `npm install -g @forsvn/syncthis`, then
-`syncthis plugins list` or `syncthis sync --dry-run`.
-[app/README.md](app/README.md) covers commands and confirmations;
-[CHANGELOG.md](CHANGELOG.md) links versioned releases. This repository
-owns source; mirror-export scripts are historical helpers.
+## License
+
+[MIT](app/LICENSE)
