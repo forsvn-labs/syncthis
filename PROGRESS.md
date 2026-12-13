@@ -3,12 +3,13 @@
 ## 2026-12-13
 
 **Shipped:** Nothing shipped to npm today. The latest release is 0.21.0.
+The owner approved the [vision](VISION.md#our-mission) and [decisions](DESIGN.md#owner-decisions--2026-12-13) to keep the house colors and terminal font, use the README and npm as public entry points, and require evidence of use before another release.
 
 **For people:** You can inspect installed plugins in the hub. The new directory map, Doctor table, skill paths and removal of managed copies are in source only.
 
-**Next:** The owner needs to record the [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md) decision. If work continues, the release maintainer should resolve the existing lint errors, run the [package checks](ANATOMY.md#run) and compare the next npm version with its tag.
+**Next:** The owner will check reports from package users for evidence of use. Before another release, the maintainer must resolve the existing lint errors, run the [package checks](ANATOMY.md#run) and compare the next npm version with its tag.
 
-**Blocked:** The June plan called for archiving the project without traction by August 1, or earlier if executor.sh added Claude plugin support. The decision is not recorded. The package fails `bun run lint`. To verify Cursor activation, maintainers still need a repeatable way to read its active plugins.
+**Blocked:** Another release needs evidence of use. The [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md) called for archiving the project without traction by August 1, or earlier if executor.sh added Claude plugin support. The package fails `bun run lint`. To verify Cursor activation, maintainers still need a repeatable way to read its active plugins.
 
 **Proof:** [Published package](https://www.npmjs.com/package/@forsvn/syncthis/v/0.21.0) · [Unreleased changes](app/CHANGELOG.md#unreleased) · [Cursor limits](app/README.md#compatibility-honesty)
 
