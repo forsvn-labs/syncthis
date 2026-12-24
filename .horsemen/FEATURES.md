@@ -3,7 +3,7 @@
 ## Start
 
 Use Node.js 22 or later. Run `npm install -g @forsvn/syncthis`.
-Install a plugin in one [readable agent](app/README.md#supported-host-matrix).
+Install a plugin in one [readable agent](../app/README.md#supported-host-matrix).
 Run `syncthis plugins list`, then `syncthis sync --dry-run` to see what
 can move to other agents. Replace `demo` in the examples with a listed name.
 
@@ -97,7 +97,7 @@ can move to other agents. Replace `demo` in the examples with a listed name.
 
 **Tip:** In the hub, select **Doctor** and use the arrow keys to scroll.
 
-**Limits:** Doctor makes no changes. The [unreleased host table](CHANGELOG.md#unreleased) lists paths, not proof of activation.
+**Limits:** Doctor makes no changes. The [unreleased host table](../CHANGELOG.md#unreleased) lists paths, not proof of activation.
 
 ### Update Syncthis
 
@@ -115,5 +115,5 @@ can move to other agents. Replace `demo` in the examples with a listed name.
 
 ## Command reference
 
-Run `syncthis help` for commands and outcomes. See the [package guide](app/README.md#public-commands)
+Run `syncthis help` for commands and outcomes. See the [package guide](../app/README.md#public-commands)
 for flags. `plugins add` and `plugins mirror` remain for compatibility.

@@ -12,7 +12,7 @@ Native Agent Plugins coverage currently includes Claude Code, Codex, GitHub Copi
 |---|---|
 | [`../app/`](../app/) | Private source of truth for the CLI published as `@forsvn/syncthis`. |
 | [`../scripts/publish-mirror.sh`](../scripts/publish-mirror.sh) | Push-only publisher from tracked `app/` files to the public mirror. |
-| [`../DESIGN.md`](../DESIGN.md), [`../TASTE.md`](../TASTE.md) | Design records. No identity of its own yet; the terminal uses the FORSVN house colours. |
+| [`../DESIGN.md`](../.horsemen/DESIGN.md), [`../TASTE.md`](../.horsemen/DESIGN.md) | Design records. No identity of its own yet; the terminal uses the FORSVN house colours. |
 
 ## Wiring
 

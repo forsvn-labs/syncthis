@@ -1,8 +1,8 @@
 # Project context
 
-Horsemen v3: [Vision](VISION.md), [Features](FEATURES.md), [Progress](PROGRESS.md), [Anatomy](ANATOMY.md).
+Horsemen v3: [Vision](.horsemen/VISION.md), [Features](.horsemen/FEATURES.md), [Progress](.horsemen/PROGRESS.md), [Anatomy](.horsemen/ANATOMY.md).
 
-[Design](DESIGN.md), [Original files](BINARY.md), [Quick start](README.md), [Release notes](CHANGELOG.md).
+[Design](.horsemen/DESIGN.md), [Original files](.horsemen/BINARY.md), [Quick start](README.md), [Release notes](CHANGELOG.md).
 
 Read the top of PROGRESS before project work. Read ANATOMY before you
 change discovery, adaptation, outcomes, or lifecycle behavior.

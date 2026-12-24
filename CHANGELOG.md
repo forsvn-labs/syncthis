@@ -4,13 +4,13 @@
 
 ### Added
 
-- [Doctor](FEATURES.md#diagnose-a-blocked-sync) lists plugin, skill and MCP paths for each agent. A directory alone does not prove activation.
+- [Doctor](.horsemen/FEATURES.md#diagnose-a-blocked-sync) lists plugin, skill and MCP paths for each agent. A directory alone does not prove activation.
 
 ### Changed
 
-- [Sync](FEATURES.md#sync-installed-plugins) uses agent-specific directories for local packages and skills. Cursor receives compatible local plugins in `~/.cursor/plugins/local` and stays `adapted`.
-- [Removal](FEATURES.md#remove-a-plugin) can delete managed plugin and skill copies. It leaves unmanaged neighbors in place.
-- The [hub](FEATURES.md#open-the-plugin-hub) and welcome screen use a forest accent instead of neon colors.
+- [Sync](.horsemen/FEATURES.md#sync-installed-plugins) uses agent-specific directories for local packages and skills. Cursor receives compatible local plugins in `~/.cursor/plugins/local` and stays `adapted`.
+- [Removal](.horsemen/FEATURES.md#remove-a-plugin) can delete managed plugin and skill copies. It leaves unmanaged neighbors in place.
+- The [hub](.horsemen/FEATURES.md#open-the-plugin-hub) and welcome screen use a forest accent instead of neon colors.
 
 [Source changes](app/CHANGELOG.md#unreleased)
 
@@ -18,7 +18,7 @@
 
 ### Added
 
-- Run `syncthis` to [inspect installed plugins](FEATURES.md#open-the-plugin-hub) and [enable or disable them](FEATURES.md#enable-or-disable-a-plugin) after a preview.
+- Run `syncthis` to [inspect installed plugins](.horsemen/FEATURES.md#open-the-plugin-hub) and [enable or disable them](.horsemen/FEATURES.md#enable-or-disable-a-plugin) after a preview.
 
 ### Changed
 
