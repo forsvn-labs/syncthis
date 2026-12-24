@@ -1,5 +1,5 @@
 # Project context
 
-Core Horsemen records: [VISION.md](../../VISION.md), [USAGE.md](../../USAGE.md), [PROGRESS.md](../../PROGRESS.md), [ANATOMY.md](../../ANATOMY.md).
+Core Horsemen records: [VISION.md](../../.horsemen/VISION.md), [USAGE.md](../../.horsemen/FEATURES.md), [PROGRESS.md](../../.horsemen/PROGRESS.md), [ANATOMY.md](../../.horsemen/ANATOMY.md).
 
-Supporting project docs: [DESIGN.md](../../DESIGN.md), [README.md](../../README.md), [CHANGELOG.md](../../CHANGELOG.md).
+Supporting project docs: [DESIGN.md](../../.horsemen/DESIGN.md), [README.md](../../README.md), [CHANGELOG.md](../../CHANGELOG.md).

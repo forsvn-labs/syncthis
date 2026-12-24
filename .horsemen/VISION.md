@@ -29,4 +29,4 @@ We plan explicit, reversible changes before we write. We never hide lost
 capabilities. Agent Plugins owns the model. We do not create another
 manifest, plugin standard, hosted registry or marketplace.
 
-Exact outcomes: [product contract](app/docs/plugin-product-contract.md).
+Exact outcomes: [product contract](../app/docs/plugin-product-contract.md).

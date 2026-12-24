@@ -11,16 +11,16 @@ lose before you sync.
 1. Install Node.js 22 or later. Run `npm install -g @forsvn/syncthis`.
 2. Run `syncthis plugins list`. Find a plugin you installed in Claude Code,
    Codex, GitHub Copilot or Grok Build.
-3. Run `syncthis sync --dry-run`. Check the [outcome for each agent](FEATURES.md#sync-installed-plugins).
+3. Run `syncthis sync --dry-run`. Check the [outcome for each agent](.horsemen/FEATURES.md#sync-installed-plugins).
    The preview makes no changes.
 
 Run `syncthis` in a terminal to open the interactive hub.
 
 ## Explore
 
-- [Use a feature](FEATURES.md) · [Commands and supported agents](app/README.md) · [Release notes](CHANGELOG.md)
-- [Our mission](VISION.md) · [What happened today](PROGRESS.md)
-- [How it works](ANATOMY.md) · [Design rules](DESIGN.md) · [Original files](BINARY.md)
+- [Use a feature](.horsemen/FEATURES.md) · [Commands and supported agents](app/README.md) · [Release notes](CHANGELOG.md)
+- [Our mission](.horsemen/VISION.md) · [What happened today](.horsemen/PROGRESS.md)
+- [How it works](.horsemen/ANATOMY.md) · [Design rules](.horsemen/DESIGN.md) · [Original files](.horsemen/BINARY.md)
 
 ## Contributing
 

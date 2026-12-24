@@ -9,9 +9,9 @@ The owner approved the [vision](VISION.md#our-mission) and [decisions](DESIGN.md
 
 **Next:** The owner will check reports from package users for evidence of use. Before another release, the maintainer must resolve the existing lint errors, run the [package checks](ANATOMY.md#run) and compare the next npm version with its tag.
 
-**Blocked:** Another release needs evidence of use. The [June plan](app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md) called for archiving the project without traction by August 1, or earlier if executor.sh added Claude plugin support. The package fails `bun run lint`. To verify Cursor activation, maintainers still need a repeatable way to read its active plugins.
+**Blocked:** Another release needs evidence of use. The [June plan](../app/docs/plans/2026-06-20-001-feat-unified-add-verb-positioning-plan.md) called for archiving the project without traction by August 1, or earlier if executor.sh added Claude plugin support. The package fails `bun run lint`. To verify Cursor activation, maintainers still need a repeatable way to read its active plugins.
 
-**Proof:** [Published package](https://www.npmjs.com/package/@forsvn/syncthis/v/0.21.0) · [Unreleased changes](app/CHANGELOG.md#unreleased) · [Cursor limits](app/README.md#compatibility-honesty)
+**Proof:** [Published package](https://www.npmjs.com/package/@forsvn/syncthis/v/0.21.0) · [Unreleased changes](../app/CHANGELOG.md#unreleased) · [Cursor limits](../app/README.md#compatibility-honesty)
 
 ### Backlog
 
@@ -52,7 +52,7 @@ Fix confirmed gaps in how agents handle plugins. Add an agent only when tests sh
 
 **Blocked:** Not recorded
 
-**Proof:** [0.20.0 notes](app/CHANGELOG.md#0200--2026-08-25) · [npm release](https://www.npmjs.com/package/@forsvn/syncthis/v/0.20.0) · [Try it](FEATURES.md#open-the-plugin-hub)
+**Proof:** [0.20.0 notes](../app/CHANGELOG.md#0200--2026-08-25) · [npm release](https://www.npmjs.com/package/@forsvn/syncthis/v/0.20.0) · [Try it](FEATURES.md#open-the-plugin-hub)
 
 ## 2026-08-11
 
